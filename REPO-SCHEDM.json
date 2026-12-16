@@ -1,0 +1,286 @@
+{
+  "opConVersion" : "26.0",
+  "userDescription" : "",
+  "descriptionList" : [ ],
+  "roleList" : [ {
+    "name" : "AllScripts",
+    "functionList" : [ "Maintain Tags" ]
+  }, {
+    "name" : "DR",
+    "functionList" : [ "Maintain Tags" ],
+    "machineInfoList" : [ {
+      "name" : "DESKTOP-QMQS7D3",
+      "canUpdate" : true
+    } ]
+  }, {
+    "name" : "Batchuser",
+    "functionList" : [ "Maintain Tags" ],
+    "machineInfoList" : [ {
+      "name" : "DESKTOP-QMQS7D3",
+      "canUpdate" : true
+    } ]
+  }, {
+    "name" : "Admin",
+    "functionList" : [ "Maintain Tags" ],
+    "machineInfoList" : [ {
+      "name" : "DESKTOP-QMQS7D3",
+      "canUpdate" : true
+    } ]
+  }, {
+    "name" : "Role_admin",
+    "functionList" : [ "Maintain Tags" ],
+    "machineInfoList" : [ {
+      "name" : "DESKTOP-QMQS7D3",
+      "canUpdate" : true
+    } ]
+  }, {
+    "name" : "Role_Maintenance",
+    "machineInfoList" : [ {
+      "name" : "DESKTOP-QMQS7D3",
+      "canUpdate" : true
+    } ]
+  }, {
+    "name" : "RoleBrian"
+  }, {
+    "name" : "Role_Testing",
+    "machineInfoList" : [ {
+      "name" : "DESKTOP-QMQS7D3",
+      "canUpdate" : true
+    } ]
+  }, {
+    "name" : "Role_operators",
+    "machineInfoList" : [ {
+      "name" : "DESKTOP-QMQS7D3",
+      "canUpdate" : true
+    } ]
+  } ],
+  "accessCodeList" : [ ],
+  "departmentList" : [ ],
+  "scriptList" : [ ],
+  "calendarList" : [ ],
+  "propertyList" : [ {
+    "name" : "EXETIME",
+    "value" : "-t5",
+    "encrypted" : false
+  } ],
+  "variableList" : [ {
+    "style" : "Threshold",
+    "name" : "APP001",
+    "value" : "0",
+    "used" : "0"
+  } ],
+  "scheduleList" : [ {
+    "name" : "REPO-SCHEDM",
+    "autoBuildTime" : "00:00",
+    "startTime" : "00:00",
+    "workDaySunday" : false,
+    "workDayMonday" : true,
+    "workDayTuesday" : true,
+    "workDayWednesday" : true,
+    "workDayThursday" : true,
+    "workDayFriday" : true,
+    "workDaySaturday" : false,
+    "multiInstance" : false,
+    "subSchedule" : false,
+    "concurrentScheduleFlag" : false,
+    "buildOnHold" : false,
+    "buildOverwrite" : false,
+    "autoBuildDaysInAdvance" : "-1",
+    "autoBuildDays" : "-1",
+    "autoDeleteDays" : "0",
+    "useMasterHolidayCalendar" : true,
+    "jobUpdateOnly" : false,
+    "deployInformationUpdateOnly" : false,
+    "containsSapJobs" : false,
+    "eventList" : [ ],
+    "rolesList" : [ "AllScripts", "DR", "Batchuser", "Admin", "Role_admin", "Role_Maintenance", "RoleBrian", "Role_Testing", "Role_operators" ],
+    "instancePropertiesList" : [ ],
+    "frequencyList" : [ ],
+    "jobList" : [ {
+      "name" : "CON001",
+      "type" : "Container",
+      "disableBuild" : false,
+      "multiInstance" : false,
+      "runOnEachMachineInGroup" : false,
+      "useScheduleInstanceMachine" : false,
+      "department" : "<General>",
+      "expressionDependencyList" : [ ],
+      "frequencyList" : [ {
+        "isScheduleDefined" : false,
+        "useExistingFrequencyCode" : false,
+        "name" : "Daily",
+        "frequencyPriority" : 0,
+        "nonWorkingDayAction" : "O",
+        "startOffset" : "00:00",
+        "startOffsetIndicator" : "A",
+        "buildStatus" : "Release",
+        "estimationMethod" : "Calculated",
+        "estimatedRunTime" : 1,
+        "runAgain" : "None",
+        "recurrenceStartTimeList" : [ ],
+        "dateIncludeList" : [ ],
+        "dateExcludeList" : [ ],
+        "monthExcludeList" : [ ],
+        "userDefinedTagList" : [ ],
+        "allWeeks" : {
+          "daysOfTheWeek" : "YYYYYYY",
+          "dayType" : "Working"
+        }
+      } ],
+      "eventList" : [ ],
+      "instancePropertiesList" : [ ],
+      "userDefinedTagList" : [ ],
+      "thresholdResourceUpdateList" : [ ],
+      "containerData" : {
+        "subSchedule" : "REPO-SCHEDS"
+      }
+    }, {
+      "name" : "WIN001",
+      "type" : "Windows",
+      "disableBuild" : false,
+      "multiInstance" : false,
+      "primaryMachine" : "DESKTOP-QMQS7D3",
+      "runOnEachMachineInGroup" : false,
+      "useScheduleInstanceMachine" : false,
+      "department" : "<General>",
+      "expressionDependencyList" : [ ],
+      "frequencyList" : [ {
+        "isScheduleDefined" : false,
+        "useExistingFrequencyCode" : false,
+        "name" : "Daily",
+        "frequencyPriority" : 0,
+        "nonWorkingDayAction" : "O",
+        "startOffset" : "00:00",
+        "startOffsetIndicator" : "A",
+        "buildStatus" : "Release",
+        "estimationMethod" : "Calculated",
+        "estimatedRunTime" : 1,
+        "runAgain" : "None",
+        "recurrenceStartTimeList" : [ ],
+        "dateIncludeList" : [ ],
+        "dateExcludeList" : [ ],
+        "monthExcludeList" : [ ],
+        "userDefinedTagList" : [ ],
+        "allWeeks" : {
+          "daysOfTheWeek" : "YYYYYYY",
+          "dayType" : "Working"
+        }
+      } ],
+      "eventList" : [ ],
+      "instancePropertiesList" : [ ],
+      "userDefinedTagList" : [ ],
+      "thresholdResourceUpdateList" : [ ],
+      "windowsData" : {
+        "jobAction" : "Run Program",
+        "user" : "Use Service Account",
+        "priority" : "Normal",
+        "commandLine" : "genericp.exe [[EXETIME]] ",
+        "runInCommandShell" : false,
+        "fail1Condition" : "NE",
+        "fail1Value" : "0",
+        "fileWatcherSubDirectorySearch" : false,
+        "scriptUseLatestVersion" : false,
+        "envVariableList" : [ ],
+        "logParsingList" : [ ],
+        "advanceFailureCriteriaList" : [ ]
+      }
+    } ],
+    "internalDependencyList" : [ ],
+    "namedInstancesList" : [ ]
+  }, {
+    "name" : "REPO-SCHEDS",
+    "autoBuildTime" : "00:00",
+    "startTime" : "00:00",
+    "workDaySunday" : false,
+    "workDayMonday" : true,
+    "workDayTuesday" : true,
+    "workDayWednesday" : true,
+    "workDayThursday" : true,
+    "workDayFriday" : true,
+    "workDaySaturday" : false,
+    "multiInstance" : false,
+    "subSchedule" : true,
+    "concurrentScheduleFlag" : false,
+    "buildOnHold" : false,
+    "buildOverwrite" : false,
+    "autoBuildDaysInAdvance" : "-1",
+    "autoBuildDays" : "-1",
+    "autoDeleteDays" : "0",
+    "useMasterHolidayCalendar" : true,
+    "jobUpdateOnly" : false,
+    "deployInformationUpdateOnly" : false,
+    "containsSapJobs" : false,
+    "eventList" : [ ],
+    "rolesList" : [ "AllScripts", "DR", "Batchuser", "Admin", "Role_admin", "Role_Maintenance", "RoleBrian", "Role_Testing", "Role_operators" ],
+    "instancePropertiesList" : [ ],
+    "frequencyList" : [ ],
+    "jobList" : [ {
+      "name" : "WINS001",
+      "type" : "Windows",
+      "disableBuild" : false,
+      "multiInstance" : false,
+      "primaryMachine" : "DESKTOP-QMQS7D3",
+      "runOnEachMachineInGroup" : false,
+      "useScheduleInstanceMachine" : false,
+      "department" : "<General>",
+      "expressionDependencyList" : [ ],
+      "frequencyList" : [ {
+        "isScheduleDefined" : false,
+        "useExistingFrequencyCode" : false,
+        "name" : "Daily",
+        "frequencyPriority" : 0,
+        "nonWorkingDayAction" : "O",
+        "startOffset" : "00:00",
+        "startOffsetIndicator" : "A",
+        "buildStatus" : "Release",
+        "estimationMethod" : "Calculated",
+        "estimatedRunTime" : 1,
+        "runAgain" : "None",
+        "recurrenceStartTimeList" : [ ],
+        "dateIncludeList" : [ ],
+        "dateExcludeList" : [ ],
+        "monthExcludeList" : [ ],
+        "userDefinedTagList" : [ ],
+        "allWeeks" : {
+          "daysOfTheWeek" : "YYYYYYY",
+          "dayType" : "Working"
+        }
+      } ],
+      "eventList" : [ ],
+      "instancePropertiesList" : [ ],
+      "userDefinedTagList" : [ ],
+      "thresholdResourceUpdateList" : [ ],
+      "windowsData" : {
+        "jobAction" : "Run Program",
+        "user" : "Use Service Account",
+        "priority" : "Normal",
+        "commandLine" : "genericp.exe [[EXETIME]]",
+        "runInCommandShell" : false,
+        "fail1Condition" : "NE",
+        "fail1Value" : "0",
+        "fileWatcherSubDirectorySearch" : false,
+        "scriptUseLatestVersion" : false,
+        "envVariableList" : [ ],
+        "logParsingList" : [ ],
+        "advanceFailureCriteriaList" : [ ]
+      }
+    } ],
+    "internalDependencyList" : [ {
+      "jobName" : "WINS001",
+      "scheduleName" : "REPO-SCHEDS",
+      "indicator" : "THRESHOLD_RESOURCE",
+      "frequencyName" : "********",
+      "jobCheckAllDays" : false,
+      "jobNameLike" : false,
+      "jobOffset" : 0,
+      "thresholdResourceType" : "THRESHOLD",
+      "thresholdResourceName" : "APP001",
+      "thresholdResourceValue" : 1,
+      "thresholdResourceOperand" : "EQ",
+      "thresholdResourceAllIndicator" : false
+    } ],
+    "namedInstancesList" : [ ]
+  } ],
+  "externalDependencyList" : [ ],
+  "externalDependencyOnList" : [ ]
+}
